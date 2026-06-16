@@ -1,0 +1,9 @@
+﻿label,file,method,use_ckks,keep_ratio,rounds,final_acc,best_acc,mean_acc,mean_comm_MB,mean_upload_ratio,mean_sparse_err,mean_ckks_err,mean_residual_norm,max_residual_norm
+FedAvg,mnist_fedavg_kr0.1_decay0.5_clip1.0_plain_m5_round_logs.csv,fedavg,0,0.1,50,0.9792,0.9795,0.9578479999999999,0.0,1.0,0.0,0.0,0.0,0.0
+"Stable Balanced-EF, keep=0.25",mnist_balanced_ef_kr0.25_decay0.5_clip1.0_plain_m5_round_logs.csv,balanced_ef,0,0.25,50,0.9751,0.9752,0.946402,0.0,0.2586206896551724,0.7501975251510073,0.0,0.7636978440029655,2.0698602527692604
+"Stable Balanced-EF, keep=0.1",mnist_balanced_ef_kr0.1_decay0.5_clip1.0_plain_m5_round_logs.csv,balanced_ef,0,0.1,50,0.9682,0.9682,0.9271980000000001,0.0,0.1034482758620689,0.8374288876176087,0.0,0.9207260155147796,2.3857888441066817
+"Global Top-k, keep=0.1",mnist_global_topk_kr0.1_decay0.5_clip1.0_plain_m5_round_logs.csv,global_topk,0,0.1,50,0.9611,0.9627,0.9191119999999999,0.0,0.1034482758620689,0.828493002780213,0.0,0.0,0.0
+"Balanced Layer-aware, keep=0.1",mnist_balanced_kr0.1_decay0.5_clip1.0_plain_m5_round_logs.csv,balanced,0,0.1,50,0.959,0.9598,0.9168540000000001,0.0,0.1034482758620689,0.8011884119052398,0.0,0.0,0.0
+FedAvg + CKKS,mnist_fedavg_kr0.1_decay0.5_clip1.0_ckks_m5_round_logs.csv,fedavg,1,0.1,5,0.9367,0.9367,0.85968,92.4532699584961,1.0,0.0,1.633104166256196e-06,0.0,0.0
+"Balanced-EF, keep=0.1 + CKKS",mnist_balanced_ef_kr0.1_ckks_m5_round_logs.csv,balanced_ef,1,0.1,5,0.8621,0.8621,0.72378,9.564211082458495,0.10344827586206891,0.858843364630579,4.1089602581434143e-07,2.3700793122502075,4.979960227075251
+"Stable Balanced-EF, keep=0.1 + CKKS",mnist_balanced_ef_kr0.1_decay0.5_clip1.0_ckks_m5_round_logs.csv,balanced_ef,1,0.1,5,0.8339,0.8339,0.71694,9.563924789428711,0.10344827586206891,0.7934732199074988,5.207729772002158e-07,1.5109438884348962,2.3857888022668945
