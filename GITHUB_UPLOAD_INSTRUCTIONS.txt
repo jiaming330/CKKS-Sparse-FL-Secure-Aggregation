@@ -1,0 +1,30 @@
+GitHub upload instructions
+==========================
+
+1. Open your existing GitHub repository root:
+   CKKS-Sparse-FL-Secure-Aggregation
+
+2. Click: Add file -> Upload files.
+
+3. Drag the CONTENTS of this folder into the GitHub upload page, not the outer folder itself.
+   The paths should appear as:
+   experiments/...
+   sparsification/...
+   fl/...
+   results/...
+   README_EXPERIMENTS.md
+   RUN_*.ps1
+
+4. If GitHub says some files already exist, allow overwrite. This is expected for:
+   sparsification/error_feedback.py
+   fl/trainer.py
+   experiments/*.py
+
+5. Suggested commit message:
+   Add residual decay sensitivity and adaptive EF experiments
+
+6. Do NOT upload datasets/, __pycache__/, .venv/, or large model checkpoint files.
+
+7. If you have newer local V4/V5 result CSV files on your computer, also upload these local folders:
+   results/adaptive_ef_v4_packwise/
+   results/adaptive_ef_v5_packwise_refined/

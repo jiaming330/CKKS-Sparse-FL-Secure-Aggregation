@@ -1,0 +1,6 @@
+dataset,keep_ratio,method_tag,n_runs,final_acc_mean,final_acc_std,best_acc_mean,mean_acc_last5_mean,mean_adaptive_gamma_last5
+MNIST,0.10,softboost_local_08_095,5,0.96734,0.002266,0.96956,0.966796,0.888955
+MNIST,0.10,fixed08,5,0.96732,0.002989,0.96946,0.966696,0.8
+MNIST,0.10,fixed10,5,0.96668,0.001666,0.96892,0.966344,1.0
+MNIST,0.10,boost_local_08_10,5,0.96654,0.00095,0.96852,0.966372,0.836191
+MNIST,0.10,boost_veto_local_08_10,5,0.96654,0.00095,0.96852,0.966372,0.836191
